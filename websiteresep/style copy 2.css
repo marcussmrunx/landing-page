@@ -1,0 +1,239 @@
+
+ 
+ @font-face {
+    font-family:Benzin-ExtraBold;
+    src: url("font/Benzin-ExtraBold.ttf") format("truetype");
+
+  }
+
+  @font-face {
+    font-family:Benzin-Regular;
+    src: url("font/Benzin-Regular.ttf") format("truetype");
+
+  }
+body * {
+  opacity: 0;
+  translate: 0 40px;
+  transition: opacity .6s ease, translate .6s ease;
+}
+
+body.show * {
+  opacity: 1;
+  translate: 0 0;
+}
+
+body{
+  margin:0;
+  font-family:Arial, sans-serif;
+  background:
+    linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),
+    url("image.png");
+  background-size: cover;
+  opacity: 1 !important;
+  translate: 0 !important;
+  transition: none !important;
+}
+
+
+
+
+.inputplaceholder{
+  width:100%;
+  padding:12px 20px;
+  margin-bottom:20px;
+  box-sizing:border-box;
+  border:2px transparent;
+  border-radius:4px;
+}
+
+.judulplaceholder{
+  font-family: "Benzin-Regular", sans-serif;
+  font-size: 20px;
+  color: white;
+  margin-top: 200px;
+  margin-bottom:25px;
+  display:block;
+  text-align:center;
+}
+
+.hero{
+  text-align:center;
+  padding:70px 20px;
+  font-weight:900;
+  letter-spacing:normal;
+  color: #f9d048;
+  text-shadow: 3px 3px 10px black;
+  line-height: 0.1;
+  font-size: 25px;
+  background: linear-gradient(
+  to bottom,
+  rgb(0, 0, 0),
+  rgba(255, 165, 0, 0)
+);
+;
+}
+
+.landingblur {
+  position: relative;
+  overflow: hidden;
+  border-radius: 20px;
+  margin: auto;
+  justify-content: center;
+}
+
+
+.landing img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+
+
+/* .caption {
+  position: absolute;             
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -60%);
+  animation: captionFade 0.8s ease forwards;
+  animation-delay: var(--delay-caption, 0.15s);
+  transition: transform 0.35s ease, opacity 0.35s ease;
+  font-family: "Benzin-ExtraBold", sans-serif;
+  color: white;
+  font-size: 40px; 
+  text-shadow: 0 0 10px rgba(0,0,0,0.8);
+}*/
+
+.container {
+  max-width: 500px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  justify-content: center;
+  
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  text-align: center;
+  justify-items: center;
+  text-align: center;
+  margin: auto;
+}
+
+.card {
+  transition: 0.3s;
+  text-decoration: none;
+  display: block;
+  border-radius: 10px; 
+}
+
+.card img {
+  width: 150px;
+  transition: 0.3s;
+  background-color: white;
+  border-radius: 10px;
+}
+
+.card:hover img {
+  transform: scale(1.15);
+  filter: brightness(75%);
+}
+
+.card .label {
+  font-family: "Benzin-Regular";
+  color: white;
+  font-size: 20px;
+  transition: 0.3s;
+}
+
+.card:hover .label {
+  color: orange;
+  transform: scale(1.1);
+  text-shadow: 3px 3px 10px black;
+}
+
+.sejarah, .delivery, .menu {
+  width: 175px;     
+  display: block;
+  margin: center;      
+  border-radius: 10px;
+  background-color: white;
+  box-shadow: 0px 4px 10px rgba(0,0,0,0.4);
+
+
+}
+
+.judul{
+  font-family: "Benzin-ExtraBold", sans-serif;
+  font-size: 50px;
+  margin-bottom: 10px;
+}
+
+.subjudul{
+  font-family: "Benzin-Regular", sans-serif;
+  font-size: 20px;
+  margin-top: 30px;
+  color: #f77f00;
+}
+
+.gallery1{
+  max-width:1100px;
+  margin:center;
+  padding:30px;
+  justify-content: center;
+  align-items: center;
+}
+
+.gallery2{
+  max-width:1100px;
+  margin:auto;
+  padding:30px;
+  
+}
+.gallery img{
+  border-radius:10px;margin-bottom:16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin: center;
+}
+
+.big{margin-bottom:30px}
+.grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:10px;
+}
+.info{max-width:800px;
+  margin:70px auto;
+  margin-bottom: 0px;
+  text-align:center;
+  color: #f9d048;
+  text-shadow: 3px 3px 10px black;}
+
+  footer{text-align:center;
+  padding:0px 0;
+    color: #f9d048;
+  text-shadow: 3px 3px 10px black;
+  font-size:14px;}
+
+.akhir{
+  text-align:center;
+  padding:0px 0;
+  color: #f9d048;
+  text-shadow: 3px 3px 10px black;
+  font-size:12px;
+  margin-top:0px
+}
+
+  @media(max-width:650px){.grid{grid-template-columns:1fr}}
